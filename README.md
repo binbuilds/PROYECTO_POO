@@ -30,3 +30,8 @@ El núcleo lógico del juego está diseñado respetando las buenas prácticas de
 * **Interfaz:** XML (ConstraintLayout, ScrollView, Views personalizadas y Custom Drawables)
 * **Assets:** Interfaz y sprites orientados a una estética retro/pixel art.
 
+## Colaboradores
+* Ariel Lucas Quimis
+* Bianka Lino Rivera
+* Isaac Morán Ceballos
+
